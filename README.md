@@ -130,7 +130,7 @@ Bu proje MIT lisansı altında lisanslanmıştır.
 
 ## 👨‍💻 Geliştirici
 
-Proje sahibi: [@mcuzlas](https://github.com/mcuzlas)
+Proje sahibi: [@canuzlas](https://github.com/canuzlas)
 
 ## 🙏 Teşekkürler
 
